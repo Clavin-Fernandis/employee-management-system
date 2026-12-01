@@ -1,5 +1,3 @@
-# employee-management-system
-Employee Management System REST API using Java, Spring Boot and MySQL
 # Employee Management System
 
 A full-stack web application developed using **Java, Spring Boot, and MySQL** to manage employee records efficiently.
