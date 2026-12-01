@@ -1,5 +1,41 @@
 # employee-management-system
 Employee Management System REST API using Java, Spring Boot and MySQL
+# Employee Management System
+
+A full-stack web application developed using **Java, Spring Boot, and MySQL** to manage employee records efficiently.
+
+## Features
+
+- Add, view, update, and delete employee records.
+- Search employees by name prefix.
+- Filter employees based on years of service.
+- Generate reports based on minimum salary.
+- Client-side and server-side validation.
+- REST API integration with MySQL database.
+- Responsive user interface.
+
+## Technologies Used
+
+- **Backend:** Java 21, Spring Boot, Spring Data JPA
+- **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
+- **Database:** MySQL
+- **Tools:** IntelliJ IDEA, Maven, Postman, MySQL Workbench
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/v1/employees` | Retrieve all employees |
+| GET | `/api/v1/employees/{id}` | Retrieve an employee |
+| POST | `/api/v1/employees` | Add a new employee |
+| PUT | `/api/v1/employees/{id}` | Update employee details |
+| DELETE | `/api/v1/employees/{id}` | Delete an employee |
+| GET | `/api/v1/employees/reports` | Generate employee reports |
+
+## Project Objective
+
+To demonstrate full-stack application development through REST API implementation, database integration, CRUD operations, employee reporting, and validation using Spring Boot and modern web technologies.
+
 ## Project Output Screenshots
 
 1. [Main Dashboard](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/MainDashB.png)
