@@ -8,7 +8,7 @@ Employee Management System REST API using Java, Spring Boot and MySQL
 4. [Edit Employee](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/EditEmp.png)
 5. [Edit Employee Success](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/EditSucc.png)
 6. [Delete Employee](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/DelEmp.png)
-7. [Delete Employee Success](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/DelSucccss.png)
+7. [Delete Employee Success](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/DelSuccss.png)
 8. [Search Employee by Name Prefix](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SearchByPref.png)
 9. [Search Employee by Minimum Experience](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SerByExpMin.png)
 10. [Search Employee by Minimum Salary](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SerBySalMin.png)
