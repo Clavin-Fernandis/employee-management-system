@@ -11,6 +11,10 @@ public class EmployeeDTO {
     private Long empno;
 
     @NotBlank(message = "Employee name cannot be blank")
+    @Pattern(
+            regexp = "^[A-Za-z ]+$",
+            message = "Employee name must contain only letters and spaces"
+    )
     private String empName;
 
     @NotNull(message = "Date of joining is required")

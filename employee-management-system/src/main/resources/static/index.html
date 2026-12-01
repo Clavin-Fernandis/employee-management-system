@@ -153,7 +153,10 @@
                     <div class="mb-3">
                         <label class="form-label">Employee Name</label>
                         <input type="text" id="empName"
-                               class="form-control" required>
+                               class="form-control"
+                               required
+                               pattern="[A-Za-z ]+"
+                               title="Employee name must contain only letters and spaces">
                     </div>
 
                     <div class="mb-3">
@@ -204,7 +207,6 @@
 <!-- Custom JavaScript -->
 <script src="js/app.js"></script>
 
-
 <!-- Delete Confirmation Modal -->
 <div class="modal fade" id="deleteModal" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered">
@@ -245,7 +247,6 @@
         </div>
     </div>
 </div>
-
 
 <!-- Success / Error Feedback Modal -->
 <div class="modal fade" id="feedbackModal" tabindex="-1">
