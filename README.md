@@ -46,3 +46,13 @@ To demonstrate full-stack application development through REST API implementatio
 8. [Search Employee by Name Prefix](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SearchByPref.png)
 9. [Search Employee by Minimum Experience](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SerByExpMin.png)
 10. [Search Employee by Minimum Salary](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SerBySalMin.png)
+
+## 🌐 Live Cloud Deployment
+
+The Employee Management System is deployed on **Railway Cloud** and can be accessed through the link below.
+
+**Live Website:** [Employee Management System](https://employee-management-system-production-0aa82765.up.railway.app/)
+
+**Cloud Platform:** Railway
+
+The application uses Spring Boot for the backend and MySQL for database management.
