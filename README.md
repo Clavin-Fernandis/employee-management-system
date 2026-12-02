@@ -47,6 +47,45 @@ To demonstrate full-stack application development through REST API implementatio
 9. [Search Employee by Minimum Experience](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SerByExpMin.png)
 10. [Search Employee by Minimum Salary](https://github.com/Clavin-Fernandis/employee-management-system/blob/main/Output/SerBySalMin.png)
 
+Main Dashboard
+
+<img width="1902" height="988" alt="MainDashB" src="https://github.com/user-attachments/assets/dcc98c1c-55a4-4c79-b98a-5faea0d308f0" />
+
+
+Add Employee
+
+
+
+Add Employee Success
+
+
+
+Edit Employee
+
+
+
+Edit Employee Success
+
+
+
+Delete Employee
+
+
+
+Delete Employee Success
+
+
+
+Search Employee by Name Prefix
+
+
+
+Search Employee by Minimum Experience
+
+
+
+Search Employee by Minimum Salary
+
 ## 🌐 Live Cloud Deployment
 
 The Employee Management System is deployed on **Railway Cloud** and can be accessed through the link below.
