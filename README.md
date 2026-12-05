@@ -34,6 +34,17 @@ A full-stack web application developed using **Java, Spring Boot, and MySQL** to
 
 To demonstrate full-stack application development through REST API implementation, database integration, CRUD operations, employee reporting, and validation using Spring Boot and modern web technologies.
 
+## 🌐 Live Cloud Deployment
+
+The Employee Management System is deployed on **Railway Cloud** and can be accessed through the link below.
+
+**Live Website:** [Employee Management System](https://employee-management-system-production-0aa82765.up.railway.app/)
+
+**Cloud Platform:** Railway
+
+The application uses Spring Boot for the backend and MySQL for database management.
+
+
 ## Project Output Screenshots
 
 Main Dashboard
@@ -86,12 +97,3 @@ Search Employee by Minimum Salary
 <img width="1887" height="980" alt="SerBySalMin" src="https://github.com/user-attachments/assets/5447da81-6a5d-45e8-bfee-5542a51f3a93" />
 
 
-## 🌐 Live Cloud Deployment
-
-The Employee Management System is deployed on **Railway Cloud** and can be accessed through the link below.
-
-**Live Website:** [Employee Management System](https://employee-management-system-production-0aa82765.up.railway.app/)
-
-**Cloud Platform:** Railway
-
-The application uses Spring Boot for the backend and MySQL for database management.
